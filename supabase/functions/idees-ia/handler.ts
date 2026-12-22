@@ -9,8 +9,8 @@
 //
 // Variables d'environnement (secrets Supabase) :
 //   ANTHROPIC_API_KEY  clé d'API (obligatoire)
-//   SITE_ORIGIN        origine autorisée, par exemple https://tandian7.github.io (plusieurs : séparées par des virgules)
-//   DATA_URL           adresse de registre.json, par exemple https://tandian7.github.io/sgiq/data/registre.json
+//   SITE_ORIGIN        origine autorisée, par exemple https://lansanacisse.github.io (plusieurs : séparées par des virgules)
+//   DATA_URL           adresse de registre.json, par exemple https://lansanacisse.github.io/sgiq/data/registre.json
 //   MODEL              modèle à utiliser (par défaut claude-haiku-5-5)
 //   LLM_URL            adresse de l'API (par défaut celle d'Anthropic ; modifiable pour les tests)
 //   MAX_PER_HOUR       questions par adresse IP et par heure (par défaut 10)
