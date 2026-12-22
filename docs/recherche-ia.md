@@ -26,8 +26,8 @@ Le code est dans `supabase/functions/idees-ia/` (`index.ts` point d'entrée, `ha
    supabase login
    supabase link --project-ref <identifiant-du-projet>
    supabase secrets set ANTHROPIC_API_KEY=<clé> \
-     SITE_ORIGIN=https://tandian7.github.io \
-     DATA_URL=https://tandian7.github.io/sgiq/data/registre.json
+     SITE_ORIGIN=https://lansanacisse.github.io \
+     DATA_URL=https://lansanacisse.github.io/sgiq/data/registre.json
    supabase functions deploy idees-ia --no-verify-jwt
    ```
 
